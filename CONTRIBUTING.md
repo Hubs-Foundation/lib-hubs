@@ -62,7 +62,7 @@ These built files are located in each package's `lib` directory which is include
 
 If you want to use a development build of one of the packages in this repository in another project, use `yarn link`.
 
-For example if you wanted to link [three-particle-emitter](packages/three-particle-emitter) into [hubs](https://github.com/mozilla/hubs):
+For example if you wanted to link [three-particle-emitter](packages/three-particle-emitter) into [hubs](https://github.com/Hubs-Foundation/hubs):
 
 ```
 cd /path/to/lib-hubs/packages/three-particle-emitter
@@ -81,7 +81,7 @@ yarn link three-particle-emitter
 
 Now three-particle-emitter is linked into hubs and will rebuild whenever it is changed.
 
-(Optional alternative) There is a script called `/scripts/setup-hubs-links.sh` that will attempt to setup links between this directory and your `hubs` directory. It makes sure that they refer to the same version of `THREE.js` and it avoids a naming conflict where `hubs` code refers to `<dir_hubs>/node_modules/lib-hubs` whereas the usual link method creates a directory at `<dir_hubs>/node_modules/@mozillareality/three-particle-emitter`, and so is not used by default.
+(Optional alternative) There is a script called `/scripts/setup-hubs-links.sh` that will attempt to setup links between this directory and your `hubs` directory. It makes sure that they refer to the same version of `THREE.js` and it avoids a naming conflict where `hubs` code refers to `<dir_hubs>/node_modules/lib-hubs` whereas the usual link method creates a directory at `<dir_hubs>/node_modules/@Hubs-Foundation/three-particle-emitter`, and so is not used by default.
 
 ### Publishing
 
@@ -108,7 +108,7 @@ Templates are stored in the [templates folder](templates/) and are copied into t
 Currently there are the following templates:
 
 - `library`
-  Creates a typescript library with package name `@mozillareality/{package-name}` and no dependencies.
+  Creates a typescript library with package name `@Hubs-Foundation/{package-name}` and no dependencies.
 - `example`
   Creates an example project with three and webpack setup correctly.
 
@@ -124,7 +124,7 @@ For example see [three-particle-emitter's tsconfig.json file](packages/three-par
 ]
 ```
 
-`three-particle-emitter` is dependent on `@mozillareality/easing-functions` located in `packages/easing-functions` so we need to add it as a project reference in `three-particle-emitter`'s `tsconfig.json`.
+`three-particle-emitter` is dependent on `@Hubs-Foundation/easing-functions` located in `packages/easing-functions` so we need to add it as a project reference in `three-particle-emitter`'s `tsconfig.json`.
 
 ### Importing an existing package
 
