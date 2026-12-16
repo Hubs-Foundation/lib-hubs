@@ -5,5 +5,5 @@ A collection of easing functions for use in animations.
 ## Install
 
 ```
-yarn add @mozillareality/easing-functions
+yarn add @Hubs-Foundation/easing-functions
 ```

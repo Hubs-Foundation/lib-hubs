@@ -1,14 +1,14 @@
 {
-  "name": "@mozillareality/easing-functions",
+  "name": "@Hubs-Foundation/easing-functions",
   "license": "MPL-2.0",
   "version": "0.1.1",
   "description": "",
   "repository": {
     "type": "git",
-    "url": "https://github.com/mozillareality/lib-hubs.git"
+    "url": "https://github.com/Hubs-Foundation/lib-hubs.git"
   },
   "bugs": {
-    "url": "https://github.com/mozillareality/lib-hubs/issues"
+    "url": "https://github.com/Hubs-Foundation/lib-hubs/issues"
   },
   "main": "lib/cjs/index.js",
   "module": "lib/esm/index.js",
